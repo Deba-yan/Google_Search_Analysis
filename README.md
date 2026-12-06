@@ -2,6 +2,7 @@
 
 A Python project that analyzes **Google Search Trends** using the **PyTrends API**. This project visualizes search interest across countries, tracks keyword popularity over time, and compares multiple search terms using interactive and static charts.
 
+
 ---
 
 ## 📌 Features
